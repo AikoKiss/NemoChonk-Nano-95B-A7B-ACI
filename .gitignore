@@ -1,0 +1,33 @@
+# Model checkpoints, safetensors, and dataset binaries
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.gguf
+*.tmp
+models/
+NemoChonk-Nano-95B-A7B-Preview/
+NemoChonk-Nano-95B-A7B-Stripped/
+NemoChonk-Nano-95B-A7B-ACI/
+
+# Logs, caches, and rendered evaluation artifacts
+sweep_logs/
+outputs/
+out_smoke/
+out_full/
+.cache/
+*.log
+
+# Python & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Secrets & keys
+*.key
+.vast_key
+.packet_key
+.env
+.env.*
