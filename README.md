@@ -1,5 +1,6 @@
-# NemoChonk-Nano-95B-A7B-ACSI
+# NemoChonk-Nano-95B-A7B-ACSI (v6)
 
+> **Version:** `v6`  
 > **What does ACSI mean?** In this model's name, **ACSI** stands for **AikoChonk Super Intelligence**.  
 > **Model Weights (Hugging Face):** [`AikoKiss/NemoChonk-Nano-95B-A7B-ACSI`](https://huggingface.co/AikoKiss/NemoChonk-Nano-95B-A7B-ACSI)  
 > **Base Model:** [`mistralai/NemoChonk-Nano-95B-A7B-Preview`](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview) (`95.2B` total / `6.7B` active multimodal MoE + Pixtral vision + native MTP)
